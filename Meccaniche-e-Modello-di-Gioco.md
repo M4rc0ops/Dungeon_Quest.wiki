@@ -1,1 +1,5 @@
-..
+Il dungeon è suddiviso in tre piani, ciascuno composto da stanze e corridoi che formano la mappa di gioco. Durante l'esplorazione, il giocatore può incontrare nemici e boss, e raggiungere le scale che permettono di avanzare al piano successivo. L'avventura continua fino al raggiungimento della stanza finale presente null'ultimo piano.
+
+Il giocatore controlla un eroe che deve affrontare questi nemici presenti. I boss rappresentano una delle sfide principali dell'avventura, dove alla loro sconfitta permettono di accedere alle scale per salire al piano successivo.
+
+L'obiettivo è attraversare tutti i piani del dungeon, superare gli ostacoli e raggiungere la conclusione dell'avventura. La partita può terminare con la vittoria attraverso il raggiungimento della stanza finale, o con una sconfitta, quando l'eroe perde tutti i suoi punti vita.
