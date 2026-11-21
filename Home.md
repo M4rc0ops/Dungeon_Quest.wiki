@@ -9,3 +9,4 @@ Dungeon Quest è un GDR che si basa sulla scalata di una torre a tre piani con n
 * [Meccaniche e Modello di Gioco](https://github.com/M4rc0ops/Dungeon_Quest/wiki/Meccaniche-e-Modello-di-Gioco)
 * [Salvataggio e Caricamento Dati](https://github.com/M4rc0ops/Dungeon_Quest/wiki/Salvataggio-e-Caricamento-Dati)
 * [Possibili Sviluppi Futuri](https://github.com/M4rc0ops/Dungeon_Quest/wiki/Possibili-Sviluppi-Futuri)
+* [Principi SOLID e Clean Code](https://github.com/M4rc0ops/Dungeon_Quest/wiki/Principi-SOLID-e-Clean-Code)
