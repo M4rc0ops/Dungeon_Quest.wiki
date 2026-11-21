@@ -1,1 +1,1 @@
-Welcome to the Dungeon_Quest wiki!
+Dungeon Quest è un GDR che si basa sulla scalata di una torre a tre piani con nemici da affrontare e boss da sconfiggere. L'obbiettivo del gioco è arrivare nella stanza finale in cima alla torre riuscendo a sopravvivere agli attacchi avversari
